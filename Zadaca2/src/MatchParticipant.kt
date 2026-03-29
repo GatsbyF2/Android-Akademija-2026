@@ -1,0 +1,3 @@
+interface MatchParticipant{
+    fun performAction()
+}
